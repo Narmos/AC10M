@@ -3,7 +3,7 @@
 
 # AC10M
 
-:white_check_mark: Tested on Windows 10/11, macOS 13/14 and Ubuntu 22.04 LTS/24.04 LTS/24.10
+:white_check_mark: Tested on Windows 10/11, macOS 13/14 and Ubuntu 22.04 LTS/24.04 LTS/26.04 LTS
 
 ## Prerequisite
 
@@ -12,7 +12,7 @@
     For Ubuntu, Python 3 is already installed by default, however, you must install the Python package manager `pip`, the `venv` and the `Tkinter` libraries which are included by default on Windows and macOS
 
     ```
-    sudo apt install python3-{pip,tk,venv)
+    sudo apt install python3-{pip,tk,venv}
     ```
 2. Set up a Python virtual environment
 
