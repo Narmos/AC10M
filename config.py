@@ -72,7 +72,7 @@ res_width = 1920 * res_scale
 res_height = 1080 * res_scale
 
 # Dimensions d'affichage de la cible
-target_width = target_height = 770
+target_width = target_height = 950
 
 # Source video
 #source = cv2.VideoCapture(f"{script_path}/videos/cible_webcam.mp4") # video de test
